@@ -33,6 +33,7 @@ All tools are **free**, **no login required**, and **privacy-first**.
 - [CieloNotes](https://tools.cieloweb.com/tools/cielonotes) – Fast and simple notes app.  
 - [Daily Focus Planner](https://tools.cieloweb.com/tools/daily-focus-planner) – Plan your day and stay productive.  
 - [Freelancer Invoice Generator](https://tools.cieloweb.com/tools/freelancer-invoice-generator) – Create professional invoices in seconds.  
+- [Doc Tool Shed](https://doctoolshed.com/) – Fill in invoices, estimates and agreements locally and export an editable Word file or PDF.
 
 ## SEO & Content
 
