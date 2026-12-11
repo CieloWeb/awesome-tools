@@ -137,6 +137,7 @@ All tools are **free**, **no login required**, and **privacy-first**.
 - [Link Inspector](https://tools.cieloweb.com/tools/link-inspector)  
 - [Pixel Cleaner](https://tools.cieloweb.com/tools/pixel-cleaner)  
 - [Font Finder](https://tools.cieloweb.com/tools/font-finder)  
+- [QR Code Shed – Bulk QR codes from CSV](https://qrcodeshed.com/bulk-qr-code-generator/)
 
 ## Live Data & Monitoring
 
